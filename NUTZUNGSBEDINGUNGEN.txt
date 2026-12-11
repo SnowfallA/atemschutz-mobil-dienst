@@ -1,0 +1,34 @@
+Nutzungsbedingungen der Atemschutz-Verwaltung
+
+Gelten für die Atemschutz-Verwaltung, die Atemschutz-App und den Mobil-Dienst.
+© David Luger, alle Rechte vorbehalten.
+
+1. Verwenden. Feuerwehren und ihre Mitglieder dürfen die Programme kostenlos
+   verwenden, auf beliebig vielen Geräten.
+
+2. Weitergeben. Die Pakete dürfen unverändert und kostenlos an andere
+   Feuerwehren weitergegeben werden. Die neueste Version liegt auf der
+   Download-Seite der Atemschutz-Verwaltung.
+
+3. Nicht erlaubt ist es, die Programme zu verkaufen, zu vermieten, zu verändern
+   oder als eigenes Werk auszugeben. Den Quellcode wiederherzustellen ist nur
+   erlaubt, soweit das Gesetz es ausdrücklich zulässt.
+
+4. Hilfsmittel. Die Programme unterstützen bei Überwachung, Prüfung und
+   Fristen. Maßgeblich bleiben die Richtlinien des Landes-Feuerwehrverbands, die
+   Angaben der Gerätehersteller und die Entscheidung der Verantwortlichen vor
+   Ort.
+
+5. Haftung. Die Programme werden kostenlos und ohne Gewähr bereitgestellt. Der
+   Urheber haftet nur für Vorsatz und grobe Fahrlässigkeit. Ansprüche, die das
+   Gesetz zwingend vorsieht, bleiben unberührt.
+
+6. Bestandteile anderer stehen unter ihren eigenen Lizenzen, die vorgehen, etwa
+   PostgreSQL, Python, OpenSSL und die Schrift Fira Sans. Ihre Lizenztexte
+   liegen den Paketen bei.
+
+7. Versionen. Für jede Version gelten die Bedingungen, die ihr beiliegen.
+   Versionen bis 2.16.0 standen unter der EUPL-1.2. Wer sie so erhalten hat,
+   behält diese Rechte.
+
+8. Recht. Es gilt österreichisches Recht.
