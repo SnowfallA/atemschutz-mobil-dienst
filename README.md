@@ -63,4 +63,5 @@ Datenbankverbindung ab und trägt den Windows-Dienst „Atemschutz Mobil-Dienst�
 | `Atemschutz-Mobil-Dienst-Setup-<version>.exe` | Mobil-Dienst für Windows mit Setup |
 | `Atemschutz-Mobil-Dienst-<version>-windows-x64.zip` | Mobil-Dienst für Windows ohne Setup |
 
-© David Luger, EUPL-1.2.
+© David Luger. Es gelten die [Nutzungsbedingungen](NUTZUNGSBEDINGUNGEN.txt), sie liegen jedem Paket bei. Versionen bis 2.16.0 stehen
+unter der EUPL-1.2.
